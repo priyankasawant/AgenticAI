@@ -1,0 +1,11 @@
+# Core dependencies for the AgenticAI project
+azure-ai-projects==1.0.0
+azure-ai-agents==1.1.0
+azure-identity>=1.25.2
+python-dotenv>=1.0.0
+
+# Additional Azure packages often used in development (lock to current or later versions)
+azure-core>=1.38.2
+
+# You can add more packages here as you need them.
+streamlit
