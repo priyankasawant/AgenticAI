@@ -257,7 +257,7 @@ The Eco-Reviewer agent flags claims against FTC Green Guides:
 > **Note**: Add Microsoft Learn usernames for all team participants below:
 
 - [Team Member Name] - `Priyanka Sawant`
-
+  priyankasawant59@gmail.com
 ---
 
 ## Key Innovations
